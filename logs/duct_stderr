@@ -1,0 +1,243 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:34:42,840 [    INFO] Validating 214 files
+2026-12-13 04:34:43,100 [ WARNING] No BIDS reference root provided.
+2026-12-13 04:34:43,101 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 04:34:43,151 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 04:34:43,152 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 04:34:43,879 [    INFO] [1/214] README.txt: OK
+2026-12-13 04:34:43,939 [    INFO] [2/214] dataset_description.json: 15 issues
+2026-12-13 04:34:44,006 [    INFO] [3/214] .bidsignore: OK
+2026-12-13 04:34:44,073 [    INFO] [4/214] derivatives/template/xfms/template_from-template_to-NMT2sym_xfm.nii.gz: OK
+2026-12-13 04:34:44,136 [    INFO] [5/214] derivatives/template/xfms/template_from-NMT2sym_to-template_xfm.nii.gz: OK
+2026-12-13 04:34:44,202 [    INFO] [6/214] derivatives/template/xfms/template_from-template_to-CIVMR_xfm.nii.gz: OK
+2026-12-13 04:34:44,268 [    INFO] [7/214] derivatives/template/xfms/template_from-INIA19_to-template_xfm.nii.gz: OK
+2026-12-13 04:34:44,334 [    INFO] [8/214] derivatives/template/xfms/template_from-CIVMR_to-template_xfm.nii.gz: OK
+2026-12-13 04:34:44,398 [    INFO] [9/214] derivatives/template/xfms/template_from-template_to-INIA19_xfm.nii.gz: OK
+2026-12-13 04:34:44,466 [    INFO] [10/214] derivatives/template/labels/template_res-250um_desc-regions_dseg.nii.gz: OK
+2026-12-13 04:34:44,534 [    INFO] [11/214] derivatives/template/labels/template_res-250um_desc-FA025_wmmask.nii.gz: OK
+2026-12-13 04:34:44,601 [    INFO] [12/214] derivatives/template/labels/template_res-250um_desc-brain_mask.nii.gz: OK
+2026-12-13 04:34:44,668 [    INFO] [13/214] derivatives/template/labels/template_res-250um_desc-regions_dseg.tsv: OK
+2026-12-13 04:34:44,735 [    INFO] [14/214] derivatives/template/micr/template_res-150um_desc-synthesized_mask.nii.gz: OK
+2026-12-13 04:34:44,800 [    INFO] [15/214] derivatives/template/micr/template_res-150um_desc-photographedfraction_photo.nii.gz: OK
+2026-12-13 04:34:44,863 [    INFO] [16/214] derivatives/template/micr/template_res-150um_desc-blockfacergb_photo.nii.gz: OK
+2026-12-13 04:34:44,930 [    INFO] [17/214] derivatives/template/anat/template_res-250um_desc-MSME_T2w.nii.gz: OK
+2026-12-13 04:34:44,996 [    INFO] [18/214] derivatives/template/dwi/template_res-250um_desc-DTI_FA.nii.gz: OK
+2026-12-13 04:34:45,061 [    INFO] [19/214] derivatives/template/dwi/template_res-250um_desc-mean_b0.nii.gz: OK
+2026-12-13 04:34:45,131 [    INFO] [20/214] derivatives/template/dwi/template_res-250um_desc-SANDI_frac2.nii.gz: OK
+2026-12-13 04:34:45,200 [    INFO] [21/214] derivatives/template/dwi/template_res-250um_desc-DTI_tensor.nii.gz: OK
+2026-12-13 04:34:45,263 [    INFO] [22/214] derivatives/template/dwi/template_res-250um_desc-SANDI_frac1.nii.gz: OK
+2026-12-13 04:34:45,328 [    INFO] [23/214] derivatives/template/dwi/template_res-250um_desc-DTI_DEC.nii.gz: OK
+2026-12-13 04:34:45,395 [    INFO] [24/214] derivatives/template/dwi/template_res-250um_desc-DTI_MD.nii.gz: OK
+2026-12-13 04:34:45,463 [    INFO] [25/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-2_dwi.bvec: OK
+2026-12-13 04:34:45,528 [    INFO] [26/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_desc-MultiTE+Rsoma.nii.gz: OK
+2026-12-13 04:34:45,593 [    INFO] [27/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-6_dwi.nii.gz: OK
+2026-12-13 04:34:45,662 [    INFO] [28/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_desc-SingleTE+fsoma.nii.gz: OK
+2026-12-13 04:34:45,726 [    INFO] [29/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-3_dwi.bvec: OK
+2026-12-13 04:34:45,792 [    INFO] [30/214] derivatives/sub-M2/dwi/sub-M2_acq-HighRes+MultiShell_dwi.bvecs: OK
+2026-12-13 04:34:45,859 [    INFO] [31/214] derivatives/sub-M2/dwi/sub-M2_acq-HighRes+MultiShell_desc-CSD+tdi+univec.nii.gz: OK
+2026-12-13 04:34:45,924 [    INFO] [32/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_desc-SingleTE+diravg.nii.gz: OK
+2026-12-13 04:34:45,989 [    INFO] [33/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-1_dwi.nii.gz: OK
+2026-12-13 04:34:46,054 [    INFO] [34/214] derivatives/sub-M2/dwi/sub-M2_acq-HighRes+MultiShell_dwi.nii.gz: OK
+2026-12-13 04:34:46,120 [    INFO] [35/214] derivatives/sub-M2/dwi/sub-M2_acq-HighRes+MultiShell_desc-CSD+dec+univec.nii.gz: OK
+2026-12-13 04:34:46,186 [    INFO] [36/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_desc-MultiTE+diravg.btable: OK
+2026-12-13 04:34:46,250 [    INFO] [37/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-5_dwi.bvec: OK
+2026-12-13 04:34:46,314 [    INFO] [38/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-5_dwi.nii.gz: OK
+2026-12-13 04:34:46,380 [    INFO] [39/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-1_dwi.bval: OK
+2026-12-13 04:34:46,446 [    INFO] [40/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-3_dwi.json: OK
+2026-12-13 04:34:46,512 [    INFO] [41/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-6_dwi.bvec: OK
+2026-12-13 04:34:46,581 [    INFO] [42/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-4_dwi.bvec: OK
+2026-12-13 04:34:46,647 [    INFO] [43/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-1_dwi.bvec: OK
+2026-12-13 04:34:46,712 [    INFO] [44/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-6_dwi.json: OK
+2026-12-13 04:34:46,779 [    INFO] [45/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-3_dwi.nii.gz: OK
+2026-12-13 04:34:46,843 [    INFO] [46/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-3_dwi.bval: OK
+2026-12-13 04:34:46,915 [    INFO] [47/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_desc-MultiTE+fsoma.nii.gz: OK
+2026-12-13 04:34:46,983 [    INFO] [48/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-2_dwi.nii.gz: OK
+2026-12-13 04:34:47,054 [    INFO] [49/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-4_dwi.bval: OK
+2026-12-13 04:34:47,119 [    INFO] [50/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-2_dwi.json: OK
+2026-12-13 04:34:47,186 [    INFO] [51/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-1_dwi.json: OK
+2026-12-13 04:34:47,252 [    INFO] [52/214] derivatives/sub-M2/dwi/sub-M2_acq-HighRes+UndersampledGrid_dwi.bvals: OK
+2026-12-13 04:34:47,317 [    INFO] [53/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-5_dwi.bval: OK
+2026-12-13 04:34:47,385 [    INFO] [54/214] derivatives/sub-M2/dwi/sub-M2_acq-HighRes+MultiShell_dwi.bvals: OK
+2026-12-13 04:34:47,456 [    INFO] [55/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_desc-MultiTE+diravg.nii.gz: OK
+2026-12-13 04:34:47,526 [    INFO] [56/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_desc-SingleTE+diravg.btable: OK
+2026-12-13 04:34:47,595 [    INFO] [57/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_desc-SingleTE+fneurite.nii.gz: OK
+2026-12-13 04:34:47,665 [    INFO] [58/214] derivatives/sub-M2/dwi/sub-M2_acq-HighRes+UndersampledGrid_dwi.json: OK
+2026-12-13 04:34:47,730 [    INFO] [59/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-4_dwi.json: OK
+2026-12-13 04:34:47,797 [    INFO] [60/214] derivatives/sub-M2/dwi/sub-M2_acq-HighRes+UndersampledGrid_dwi.bvecs: OK
+2026-12-13 04:34:47,862 [    INFO] [61/214] derivatives/sub-M2/dwi/sub-M2_acq-HighRes+UndersampledGrid_dwi.nii.gz: OK
+2026-12-13 04:34:47,930 [    INFO] [62/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_desc-SingleTE+Rsoma.nii.gz: OK
+2026-12-13 04:34:47,996 [    INFO] [63/214] derivatives/sub-M2/dwi/sub-M2_acq-HighRes+MultiShell_desc-CSD+dec+scalar.nii.gz: OK
+2026-12-13 04:34:48,063 [    INFO] [64/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-4_dwi.nii.gz: OK
+2026-12-13 04:34:48,130 [    INFO] [65/214] derivatives/sub-M2/dwi/sub-M2_acq-HighRes+MultiShell_desc-CSD+tdi+scalar.nii.gz: OK
+2026-12-13 04:34:48,195 [    INFO] [66/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_desc-MultiTE+T2soma.nii.gz: OK
+2026-12-13 04:34:48,260 [    INFO] [67/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_desc-MultiTE+T2neurite.nii.gz: OK
+2026-12-13 04:34:48,326 [    INFO] [68/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-6_dwi.bval: OK
+2026-12-13 04:34:48,391 [    INFO] [69/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-2_dwi.bval: OK
+2026-12-13 04:34:48,458 [    INFO] [70/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_desc-MultiTE+fneurite.nii.gz: OK
+2026-12-13 04:34:48,522 [    INFO] [71/214] derivatives/sub-M2/dwi/sub-M2_acq-HighRes+MultiShell_dwi.json: OK
+2026-12-13 04:34:48,589 [    INFO] [72/214] derivatives/sub-M2/dwi/sub-M2_acq-MultiDim_run-5_dwi.json: OK
+2026-12-13 04:34:48,659 [    INFO] [73/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_desc-SingleTE+fsoma.nii.gz: OK
+2026-12-13 04:34:48,742 [    INFO] [74/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-4_dwi.json: OK
+2026-12-13 04:34:48,828 [    INFO] [75/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-4_dwi.nii.gz: OK
+2026-12-13 04:34:48,897 [    INFO] [76/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_desc-MultiTE+T2soma.nii.gz: OK
+2026-12-13 04:34:48,964 [    INFO] [77/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-5_dwi.nii.gz: OK
+2026-12-13 04:34:49,033 [    INFO] [78/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-5_dwi.bval: OK
+2026-12-13 04:34:49,102 [    INFO] [79/214] derivatives/sub-M1/dwi/sub-M1_acq-HighRes+UndersampledGrid_desc-CSD+dec+univec.nii.gz: OK
+2026-12-13 04:34:49,169 [    INFO] [80/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-2_dwi.json: OK
+2026-12-13 04:34:49,238 [    INFO] [81/214] derivatives/sub-M1/dwi/sub-M1_acq-HighRes+UndersampledGrid_dwi.json: OK
+2026-12-13 04:34:49,306 [    INFO] [82/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_desc-SingleTE+Rsoma.nii.gz: OK
+2026-12-13 04:34:49,376 [    INFO] [83/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-5_dwi.bvec: OK
+2026-12-13 04:34:49,444 [    INFO] [84/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_desc-SingleTE+diravg.btable: OK
+2026-12-13 04:34:49,510 [    INFO] [85/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-6_dwi.json: OK
+2026-12-13 04:34:49,574 [    INFO] [86/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_desc-SingleTE+fneurite.nii.gz: OK
+2026-12-13 04:34:49,639 [    INFO] [87/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-2_dwi.nii.gz: OK
+2026-12-13 04:34:49,707 [    INFO] [88/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-1_dwi.bval: OK
+2026-12-13 04:34:49,771 [    INFO] [89/214] derivatives/sub-M1/dwi/sub-M1_acq-HighRes+UndersampledGrid_desc-CSD+tdi+scalar.nii.gz: OK
+2026-12-13 04:34:49,835 [    INFO] [90/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-6_dwi.bvec: OK
+2026-12-13 04:34:49,901 [    INFO] [91/214] derivatives/sub-M1/dwi/sub-M1_acq-HighRes+UndersampledGrid_dwi.nii.gz: OK
+2026-12-13 04:34:49,967 [    INFO] [92/214] derivatives/sub-M1/dwi/sub-M1_acq-HighRes+UndersampledGrid_desc-CSD+tdi+univec.nii.gz: OK
+2026-12-13 04:34:50,032 [    INFO] [93/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_desc-MultiTE+Rsoma.nii.gz: OK
+2026-12-13 04:34:50,098 [    INFO] [94/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-4_dwi.bvec: OK
+2026-12-13 04:34:50,163 [    INFO] [95/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-3_dwi.bval: OK
+2026-12-13 04:34:50,227 [    INFO] [96/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-1_dwi.nii.gz: OK
+2026-12-13 04:34:50,290 [    INFO] [97/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_desc-MultiTE+T2neurite.nii.gz: OK
+2026-12-13 04:34:50,359 [    INFO] [98/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-6_dwi.nii.gz: OK
+2026-12-13 04:34:50,425 [    INFO] [99/214] derivatives/sub-M1/dwi/sub-M1_acq-HighRes+UndersampledGrid_dwi.bvals: OK
+2026-12-13 04:34:50,488 [    INFO] [100/214] derivatives/sub-M1/dwi/sub-M1_acq-HighRes+UndersampledGrid_desc-CSD+dec+scalar.nii.gz: OK
+2026-12-13 04:34:50,552 [    INFO] [101/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_desc-SingleTE+diravg.nii.gz: OK
+2026-12-13 04:34:50,619 [    INFO] [102/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_desc-MultiTE+fsoma.nii.gz: OK
+2026-12-13 04:34:50,684 [    INFO] [103/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-1_dwi.bvec: OK
+2026-12-13 04:34:50,748 [    INFO] [104/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_desc-MultiTE+diravg.nii.gz: OK
+2026-12-13 04:34:50,812 [    INFO] [105/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-4_dwi.bval: OK
+2026-12-13 04:34:50,879 [    INFO] [106/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-5_dwi.json: OK
+2026-12-13 04:34:50,942 [    INFO] [107/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-3_dwi.json: OK
+2026-12-13 04:34:51,007 [    INFO] [108/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-2_dwi.bvec: OK
+2026-12-13 04:34:51,072 [    INFO] [109/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_desc-MultiTE+fneurite.nii.gz: OK
+2026-12-13 04:34:51,135 [    INFO] [110/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-3_dwi.bvec: OK
+2026-12-13 04:34:51,199 [    INFO] [111/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-6_dwi.bval: OK
+2026-12-13 04:34:51,265 [    INFO] [112/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-3_dwi.nii.gz: OK
+2026-12-13 04:34:51,330 [    INFO] [113/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-1_dwi.json: OK
+2026-12-13 04:34:51,394 [    INFO] [114/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_desc-MultiTE+diravg.btable: OK
+2026-12-13 04:34:51,461 [    INFO] [115/214] derivatives/sub-M1/dwi/sub-M1_acq-MultiDim_run-2_dwi.bval: OK
+2026-12-13 04:34:51,529 [    INFO] [116/214] derivatives/sub-M1/dwi/sub-M1_acq-HighRes+UndersampledGrid_dwi.bvecs: OK
+2026-12-13 04:34:51,599 [    INFO] [117/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-3_dwi.bvec: OK
+2026-12-13 04:34:51,668 [    INFO] [118/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-6_dwi.bvec: OK
+2026-12-13 04:34:51,735 [    INFO] [119/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_desc-MultiTE+Rsoma.nii.gz: OK
+2026-12-13 04:34:51,803 [    INFO] [120/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_desc-SingleTE+Rsoma.nii.gz: OK
+2026-12-13 04:34:51,868 [    INFO] [121/214] derivatives/sub-M3/dwi/sub-M3_acq-HighRes+MultiShell_dwi.bvals: OK
+2026-12-13 04:34:51,935 [    INFO] [122/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-6_dwi.nii.gz: OK
+2026-12-13 04:34:52,001 [    INFO] [123/214] derivatives/sub-M3/dwi/sub-M3_acq-HighRes+MultiShell_desc-CSD+dec+scalar.nii.gz: OK
+2026-12-13 04:34:52,068 [    INFO] [124/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-5_dwi.bvec: OK
+2026-12-13 04:34:52,132 [    INFO] [125/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_desc-SingleTE+diravg.nii.gz: OK
+2026-12-13 04:34:52,198 [    INFO] [126/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-1_dwi.bval: OK
+2026-12-13 04:34:52,265 [    INFO] [127/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-3_dwi.nii.gz: OK
+2026-12-13 04:34:52,331 [    INFO] [128/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_desc-MultiTE+fsoma.nii.gz: OK
+2026-12-13 04:34:52,397 [    INFO] [129/214] derivatives/sub-M3/dwi/sub-M3_acq-HighRes+MultiShell_desc-CSD+fodf+l0.nii.gz: OK
+2026-12-13 04:34:52,463 [    INFO] [130/214] derivatives/sub-M3/dwi/sub-M3_acq-HighRes+MultiShell_dwi.nii.gz: OK
+2026-12-13 04:34:52,528 [    INFO] [131/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-6_dwi.bval: OK
+2026-12-13 04:34:52,593 [    INFO] [132/214] derivatives/sub-M3/dwi/sub-M3_acq-HighRes+UndersampledGrid_dwi.json: OK
+2026-12-13 04:34:52,658 [    INFO] [133/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-2_dwi.json: OK
+2026-12-13 04:34:52,721 [    INFO] [134/214] derivatives/sub-M3/dwi/sub-M3_acq-HighRes+MultiShell_desc-CSD+tdi+univec.nii.gz: OK
+2026-12-13 04:34:52,785 [    INFO] [135/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-3_dwi.bval: OK
+2026-12-13 04:34:52,854 [    INFO] [136/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_desc-T2w.nii.gz: OK
+2026-12-13 04:34:52,923 [    INFO] [137/214] derivatives/sub-M3/dwi/sub-M3_acq-HighRes+MultiShell_desc-CSD+dec+univec.nii.gz: OK
+2026-12-13 04:34:52,987 [    INFO] [138/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-3_dwi.json: OK
+2026-12-13 04:34:53,050 [    INFO] [139/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-4_dwi.json: OK
+2026-12-13 04:34:53,114 [    INFO] [140/214] derivatives/sub-M3/dwi/sub-M3_acq-HighRes+UndersampledGrid_dwi.bvals: OK
+2026-12-13 04:34:53,179 [    INFO] [141/214] derivatives/sub-M3/dwi/sub-M3_acq-HighRes+UndersampledGrid_dwi.nii.gz: OK
+2026-12-13 04:34:53,243 [    INFO] [142/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-2_dwi.bval: OK
+2026-12-13 04:34:53,306 [    INFO] [143/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_desc-MultiTE+diravg.nii.gz: OK
+2026-12-13 04:34:53,371 [    INFO] [144/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_desc-MultiTE+diravg.btable: OK
+2026-12-13 04:34:53,435 [    INFO] [145/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_desc-MultiTE+T2neurite.nii.gz: OK
+2026-12-13 04:34:53,500 [    INFO] [146/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-6_dwi.json: OK
+2026-12-13 04:34:53,566 [    INFO] [147/214] derivatives/sub-M3/dwi/sub-M3_acq-HighRes+UndersampledGrid_dwi.bvecs: OK
+2026-12-13 04:34:53,630 [    INFO] [148/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-1_dwi.nii.gz: OK
+2026-12-13 04:34:53,696 [    INFO] [149/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-1_dwi.json: OK
+2026-12-13 04:34:53,759 [    INFO] [150/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_desc-SingleTE+fsoma.nii.gz: OK
+2026-12-13 04:34:53,822 [    INFO] [151/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-5_dwi.bval: OK
+2026-12-13 04:34:53,887 [    INFO] [152/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_desc-SingleTE+diravg.btable: OK
+2026-12-13 04:34:53,954 [    INFO] [153/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-4_dwi.bvec: OK
+2026-12-13 04:34:54,022 [    INFO] [154/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_desc-SingleTE+fneurite.nii.gz: OK
+2026-12-13 04:34:54,088 [    INFO] [155/214] derivatives/sub-M3/dwi/sub-M3_acq-HighRes+MultiShell_desc-CSD+tdi+scalar.nii.gz: OK
+2026-12-13 04:34:54,154 [    INFO] [156/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-4_dwi.bval: OK
+2026-12-13 04:34:54,221 [    INFO] [157/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-1_dwi.bvec: OK
+2026-12-13 04:34:54,285 [    INFO] [158/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-4_dwi.nii.gz: OK
+2026-12-13 04:34:54,353 [    INFO] [159/214] derivatives/sub-M3/dwi/sub-M3_acq-HighRes+MultiShell_dwi.bvecs: OK
+2026-12-13 04:34:54,422 [    INFO] [160/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_desc-MultiTE+T2soma.nii.gz: OK
+2026-12-13 04:34:54,491 [    INFO] [161/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_desc-MultiTE+fneurite.nii.gz: OK
+2026-12-13 04:34:54,557 [    INFO] [162/214] derivatives/sub-M3/dwi/sub-M3_acq-HighRes+MultiShell_dwi.json: OK
+2026-12-13 04:34:54,625 [    INFO] [163/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-5_dwi.json: OK
+2026-12-13 04:34:54,693 [    INFO] [164/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-5_dwi.nii.gz: OK
+2026-12-13 04:34:54,759 [    INFO] [165/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-2_dwi.nii.gz: OK
+2026-12-13 04:34:54,825 [    INFO] [166/214] derivatives/sub-M3/dwi/sub-M3_acq-MultiDim_run-2_dwi.bvec: OK
+2026-12-13 04:34:54,893 [    INFO] [167/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-1_dwi.bvec: OK
+2026-12-13 04:34:54,959 [    INFO] [168/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_desc-MultiTE+fneurite.nii.gz: OK
+2026-12-13 04:34:55,024 [    INFO] [169/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_desc-MultiTE+fsoma.nii.gz: OK
+2026-12-13 04:34:55,089 [    INFO] [170/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-2_dwi.nii.gz: OK
+2026-12-13 04:34:55,155 [    INFO] [171/214] derivatives/sub-M4/dwi/sub-M4_acq-HighRes+UndersampledGrid_dwi.nii.gz: OK
+2026-12-13 04:34:55,218 [    INFO] [172/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-2_dwi.bvec: OK
+2026-12-13 04:34:55,283 [    INFO] [173/214] derivatives/sub-M4/dwi/sub-M4_acq-HighRes+MultiShell_desc-CSD+tdi+univec.nii.gz: OK
+2026-12-13 04:34:55,348 [    INFO] [174/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-5_dwi.nii.gz: OK
+2026-12-13 04:34:55,413 [    INFO] [175/214] derivatives/sub-M4/dwi/sub-M4_acq-HighRes+UndersampledGrid_dwi.json: OK
+2026-12-13 04:34:55,483 [    INFO] [176/214] derivatives/sub-M4/dwi/sub-M4_acq-HighRes+UndersampledGrid_dwi.bvecs: OK
+2026-12-13 04:34:55,549 [    INFO] [177/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-1_dwi.bval: OK
+2026-12-13 04:34:55,617 [    INFO] [178/214] derivatives/sub-M4/dwi/sub-M4_acq-HighRes+MultiShell_desc-CSD+tdi+scalar.nii.gz: OK
+2026-12-13 04:34:55,686 [    INFO] [179/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-4_dwi.bvec: OK
+2026-12-13 04:34:55,753 [    INFO] [180/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-3_dwi.json: OK
+2026-12-13 04:34:55,824 [    INFO] [181/214] derivatives/sub-M4/dwi/sub-M4_acq-HighRes+MultiShell_desc-CSD+dec+univec.nii.gz: OK
+2026-12-13 04:34:55,892 [    INFO] [182/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_desc-MultiTE+diravg.nii.gz: OK
+2026-12-13 04:34:55,964 [    INFO] [183/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_desc-MultiTE+diravg.btable: OK
+2026-12-13 04:34:56,031 [    INFO] [184/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-4_dwi.nii.gz: OK
+2026-12-13 04:34:56,099 [    INFO] [185/214] derivatives/sub-M4/dwi/sub-M4_acq-HighRes+MultiShell_dwi.bvals: OK
+2026-12-13 04:34:56,166 [    INFO] [186/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-6_dwi.bvec: OK
+2026-12-13 04:34:56,234 [    INFO] [187/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-5_dwi.bvec: OK
+2026-12-13 04:34:56,303 [    INFO] [188/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-6_dwi.bval: OK
+2026-12-13 04:34:56,371 [    INFO] [189/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_desc-MultiTE+T2soma.nii.gz: OK
+2026-12-13 04:34:56,440 [    INFO] [190/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_desc-SingleTE+diravg.btable: OK
+2026-12-13 04:34:56,507 [    INFO] [191/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_desc-SingleTE+fneurite.nii.gz: OK
+2026-12-13 04:34:56,578 [    INFO] [192/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-5_dwi.json: OK
+2026-12-13 04:34:56,648 [    INFO] [193/214] derivatives/sub-M4/dwi/sub-M4_acq-HighRes+MultiShell_desc-CSD+dec+scalar.nii.gz: OK
+2026-12-13 04:34:56,717 [    INFO] [194/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-6_dwi.json: OK
+2026-12-13 04:34:56,787 [    INFO] [195/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-5_dwi.bval: OK
+2026-12-13 04:34:56,855 [    INFO] [196/214] derivatives/sub-M4/dwi/sub-M4_acq-HighRes+MultiShell_dwi.json: OK
+2026-12-13 04:34:56,923 [    INFO] [197/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_desc-MultiTE+T2neurite.nii.gz: OK
+2026-12-13 04:34:56,994 [    INFO] [198/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_desc-MultiTE+Rsoma.nii.gz: OK
+2026-12-13 04:34:57,064 [    INFO] [199/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-1_dwi.nii.gz: OK
+2026-12-13 04:34:57,133 [    INFO] [200/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-3_dwi.nii.gz: OK
+2026-12-13 04:34:57,201 [    INFO] [201/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-6_dwi.nii.gz: OK
+2026-12-13 04:34:57,265 [    INFO] [202/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-3_dwi.bvec: OK
+2026-12-13 04:34:57,336 [    INFO] [203/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_desc-SingleTE+fsoma.nii.gz: OK
+2026-12-13 04:34:57,402 [    INFO] [204/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-1_dwi.json: OK
+2026-12-13 04:34:57,467 [    INFO] [205/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_desc-SingleTE+Rsoma.nii.gz: OK
+2026-12-13 04:34:57,535 [    INFO] [206/214] derivatives/sub-M4/dwi/sub-M4_acq-HighRes+MultiShell_dwi.bvecs: OK
+2026-12-13 04:34:57,603 [    INFO] [207/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-2_dwi.bval: OK
+2026-12-13 04:34:57,669 [    INFO] [208/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-4_dwi.bval: OK
+2026-12-13 04:34:57,737 [    INFO] [209/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-4_dwi.json: OK
+2026-12-13 04:34:57,803 [    INFO] [210/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-3_dwi.bval: OK
+2026-12-13 04:34:57,870 [    INFO] [211/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_desc-SingleTE+diravg.nii.gz: OK
+2026-12-13 04:34:57,937 [    INFO] [212/214] derivatives/sub-M4/dwi/sub-M4_acq-MultiDim_run-2_dwi.json: OK
+2026-12-13 04:34:58,004 [    INFO] [213/214] derivatives/sub-M4/dwi/sub-M4_acq-HighRes+UndersampledGrid_dwi.bvals: OK
+2026-12-13 04:34:58,071 [    INFO] [214/214] derivatives/sub-M4/dwi/sub-M4_acq-HighRes+MultiShell_dwi.nii.gz: OK
+2026-12-13 04:34:58,079 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 229
+By severity:
+  ERROR: 5
+  HINT: 10
+  INFO: 214
+By validator:
+  dandi: 215
+  bids-validator-deno: 14
+By standard:
+  DANDI-LAYOUT: 215
+  BIDS: 14
+2026-12-13 04:34:58,079 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.34.40Z-3914.log
+2026-12-13 04:34:58,950 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.34.58Z-13157.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
